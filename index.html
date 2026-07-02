@@ -1,0 +1,228 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Portfolio V1</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+      tailwind.config = {
+        theme: {
+          extend: {
+            colors: {
+              customBg: "#5C5854",
+            },
+          },
+        },
+      };
+    </script>
+  </head>
+  <body class="bg-customBg text-white mb-10">
+    <nav class="flex justify-between items-center px-4 py-1">
+      <span class="font-bold text-black text-3xl"
+        >Tarun
+        <span class="text-white">.</span>
+      </span>
+      <div class="flex space-x-6">
+        <a
+          class="text-zinc-900 font-bold hover:text-white active:scale-90 transition"
+          >Home</a
+        >
+        <a class="hover:text-black active:scale-90 transition">About</a>
+        <a class="hover:text-black active:scale-90 transition">Skills</a>
+        <a class="hover:text-black active:scale-90 transition">Contact</a>
+        <a class="hover:text-black active:scale-90 transition">Projects</a>
+      </div>
+    </nav>
+
+    <section
+      class="flex justify-between items-center max-w-6xl mx-auto mt-10 ml-4 mr-4"
+    >
+      <div class="flex-1">
+        <h1 class="text-2xl font-bold tracking-tight leading-tight mb-4">
+          Hi, I'm <span class="text-zinc-900 text-3xl">Tarun</span> <br />
+          Aspiring Full-Stack AI Engineer.
+        </h1>
+        <p class="text-sm mb-6 max-w-md">
+          I love building web applications, exploring AI tools and turning ideas
+          into real world situations.
+        </p>
+        <button
+          class="text-zinc-800 font-semibold px-2 py-2 rounded-lg bg-zinc-100 hover:text-white hover:bg-black active:scale-90 hover:translate-x-2 transition"
+        >
+          View Projects &rarr;
+        </button>
+      </div>
+      <div class="flex-1 flex justify-end">
+        <img
+          class="w-56 h-56 object-cover rounded-3xl shadow-xl"
+          src="assets/A550DC4D-6FE0-47F0-924E-19D65C71C5B3.PNG"
+        />
+      </div>
+    </section>
+
+    <section
+      class="grid grid-cols-1 md:grid-cols-4 gap-3 max-w-6xl mx-auto ml-4 mr-4 my-10"
+    >
+      <div class="bg-black/40 rounded-xl p-4">
+        <h2 class="text-sm font-semibold">About me</h2>
+        <p class="text-xs font-light">
+          Passionate about learn to code and build SaaS applications.
+        </p>
+      </div>
+      <div class="bg-black/40 rounded-xl p-4">
+        <h2 class="text-sm font-semibold">Goals</h2>
+        <p class="text-xs font-light">
+          To become a Full-Stack AI Engineer and create products that scale to
+          millions of users.
+        </p>
+      </div>
+      <div class="bg-black/40 rounded-xl p-4">
+        <h2 class="text-sm font-semibold">Learning</h2>
+        <p class="text-xs font-light">
+          Currently learning Full-Stack Development and Artificial Intelligence.
+        </p>
+      </div>
+      <div class="bg-black/40 rounded-xl p-4">
+        <h2 class="text-sm font-semibold">Journey</h2>
+        <p class="text-xs font-light">
+          From learning the basics to building real-world projects one step at a
+          time.
+        </p>
+      </div>
+    </section>
+
+    <section class="mx-4">
+      <h2 class="font-semibold text-xl my-3">Skills</h2>
+      <div class="grid grid-cols-3 md:grid-cols-5 gap-4">
+        <div class="flex items-center bg-black/30 rounded-xl p-3 gap-2">
+          <img src="assets/html-5-svgrepo-com.svg" class="w-8" />
+          <p class="text-xs font-medium">HTML</p>
+        </div>
+        <div class="flex items-center bg-black/30 rounded-xl p-3 gap-2">
+          <img src="assets/css-svgrepo-com.svg" class="w-8" />
+          <p class="text-xs font-medium">CSS</p>
+        </div>
+        <div class="flex items-center bg-black/30 rounded-xl p-3 gap-2">
+          <img src="assets/tailwind-css-svgrepo-com.svg" class="w-8" />
+          <p class="text-xs font-medium">Tailwind CSS</p>
+        </div>
+        <div class="flex items-center bg-black/30 rounded-xl p-3 gap-2">
+          <img src="assets/javascript-svgrepo-com.svg" class="w-8" />
+          <p class="text-xs font-medium">JavaScript</p>
+        </div>
+        <div class="flex items-center bg-black/30 rounded-xl p-3 gap-2">
+          <img src="assets/typescript-official-svgrepo-com.svg" class="w-8" />
+          <p class="text-xs font-medium">TypeScript</p>
+        </div>
+        <div class="flex items-center bg-black/30 rounded-xl p-3 gap-2">
+          <img src="assets/react-svgrepo-com.svg" class="w-8" />
+          <p class="text-xs font-medium">React</p>
+        </div>
+        <div class="flex items-center bg-black/30 rounded-xl p-3 gap-2">
+          <img src="assets/next-js-svgrepo-com.svg" class="w-8" />
+          <p class="text-xs font-medium">Next JS</p>
+        </div>
+        <div class="flex items-center bg-black/30 rounded-xl p-3 gap-2">
+          <img src="assets/node-js-svgrepo-com.svg" class="w-8" />
+          <p class="text-xs font-medium">Node JS</p>
+        </div>
+        <div class="flex items-center bg-black/30 rounded-xl p-3 gap-2">
+          <img src="assets/postgresql-svgrepo-com.svg" class="w-8" />
+          <p class="text-xs font-medium">PostgreSQL</p>
+        </div>
+        <div class="flex items-center bg-black/30 rounded-xl p-3 gap-2">
+          <img src="assets/prisma-svgrepo-com.svg" class="w-8" />
+          <p class="text-xs font-medium">Prisma</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="mx-4 mt-10">
+      <h2 class="font-semibold text-xl my-3">Projects</h2>
+    </section>
+    <div class="grid grid-cols-4 gap-5 mx-4">
+      <div class="flex items-start bg-black/30 rounded-xl p-3 gap-4">
+        <img class="w-8" src="assets/calculate-svgrepo-com.svg" />
+        <div class="grid">
+          <h3 class="text-sm font-semibold">Calculator</h3>
+          <a
+            class="text-xs text-white font-light hover:translate-x-1 active:scale-90 transition"
+          >
+            View Project&rarr;
+          </a>
+        </div>
+      </div>
+      <div class="flex items-start bg-black/30 rounded-xl p-3 gap-4">
+        <img class="w-8" src="assets/todo-svgrepo-com.svg" />
+        <div class="grid">
+          <h3 class="text-sm font-semibold">Todo App</h3>
+          <a
+            class="text-xs text-white font-light hover:translate-x-1 active:scale-90 transition"
+          >
+            View Project&rarr;
+          </a>
+        </div>
+      </div>
+      <div class="flex items-start bg-black/30 rounded-xl p-3 gap-4">
+        <img
+          class="w-8"
+          src="assets/movie-clapperboard-part-2-svgrepo-com.svg"
+        />
+        <div class="grid">
+          <h3 class="text-sm font-semibold">Movie Search App</h3>
+          <a
+            class="text-xs text-white font-light hover:translate-x-1 active:scale-90 transition"
+          >
+            View Project&rarr;
+          </a>
+        </div>
+      </div>
+      <div class="flex items-start bg-black/30 rounded-xl p-3 gap-4">
+        <img class="w-8" src="assets/portfolio-svgrepo-com.svg" />
+        <div class="grid">
+          <h3 class="text-sm font-semibold">Portfolio Website</h3>
+          <a
+            class="text-xs text-white font-light hover:translate-x-1 active:scale-90 transition"
+          >
+            View Project&rarr;
+          </a>
+        </div>
+      </div>
+    </div>
+    <section
+      class="flex flex-col items-center gap-1.5 bg-black/30 rounded-xl mt-10 py-4 mx-4"
+    >
+      <h2 class="font-semibold text-xl">Contact Me</h2>
+      <p class="text-xs font-light my-2">
+        let's connect and build something amazing together
+      </p>
+      <div class="flex flex-wrap justify-center items-center gap-6">
+        <a
+          href="mailto:tarunksm.07@gmail.com"
+          target="_blank"
+          class="flex items-center gap-1.5"
+        >
+          <img class="w-5" src="assets/gmail-svgrepo-com.svg" />
+          <p class="font-extralight text-xs">Gmail</p>
+        </a>
+        <a
+          href="https://github.com/Tarunksm"
+          target="_blank"
+          class="flex items-center gap-1.5"
+        >
+          <img class="w-5" src="assets/github-142-svgrepo-com.svg" />
+          <p class="font-extralight text-xs">github</p>
+        </a>
+        <a
+          href="https://www.linkedin.com/in/tarunksm07/"
+          target="_blank"
+          class="flex items-center gap-1.5"
+        >
+          <img class="w-5" src="assets/linkedin-svgrepo-com.svg" />
+          <p class="font-extralight text-xs">linkedIn</p></a
+        >
+      </div>
+    </section>
+  </body>
+</html>
